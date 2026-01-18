@@ -55,6 +55,8 @@ Napiš PHP skript, který **zobrazí pět náhodných karet z balíčku 52 karet
 
 💡 Problém: U takto generovaných karet může nastat stav, že budou dvě stejné. V extrémním případě i více než dvě. Zkus vymyslet, jak by to šlo vyřešit?
 
-## Odevzdání
+
+## Odevzdání
+Hotový funkční skript na zadané URL. Zkontroluji si jej přímo tam. 
 
 
