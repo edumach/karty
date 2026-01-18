@@ -29,22 +29,30 @@ Napiš PHP skript, který **zobrazí pět náhodných karet z balíčku 52 karet
     ```
     V případě PHP je zápis nutné opravit, protože znak `"` je vždy párový. tento zápis nebude fungovat:
     ```php
+    <?php
     echo "<img src="img/53.png">"
+    ?>
     ```
     PHP překladač "vidí" dva řetězce: `"<img src="` a `">"`. Mezi ním je `img/53.png`, který překladač vyhodnotí jako chybu - nerozumí tomu. Řešení je snadné - vnořené uvozovky **escapovat** takto:
     ```php
+    <?php
     echo "<img src=\"img/53.png\">"
+    ?>
     ```
     Zápis `\"` říká, že znak `"` je jen znak, nikoliv řídící (párový) znak.
     Dalším možným řešením je místo vnořených uvozovek použít jednoduché uvozovky (apostrofy):
     ```php
+    <?php
     echo "<img src='img/53.png'>"
+    ?>
     ```
 
 - Název souboru každého obrázku se skládá ze dvou cifer. Stačí vygenerovat náhodné číslo pro první cifru v rozsahu ... (jakém?) a pak pro druhé v rozsahu ... (jakém?) a pak je jen "slepit" např. takto: `$c1$c2`. Pamatujte, že **PHP generuje HTML kód**. Potřebujete pouze vygenerovat dvě vhodné cifry, např. `$c1 = 5` a `$c2 = 3`, ne hodnotu "padesát tři":
 
     ```php
+    <?php
     echo "<img src=\"img/$c1$c2.png\">"
+    ?>
     ```
     Po zpracování vygeneruje PHP překladač toto:
     ```html
