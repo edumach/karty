@@ -14,7 +14,9 @@
     ```
 4. Zkontroluj funkčnost webu na URL `https://tux.panska.cz/~10XPrijmeniJ/karty`
 
-## Úkol
+
+
+## Úkol
 
 Napiš PHP skript, který **zobrazí pět náhodných karet z balíčku 52 karet**. 
 
