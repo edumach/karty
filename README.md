@@ -65,6 +65,6 @@ Napiš PHP skript, který **zobrazí pět náhodných karet z balíčku 52 karet
 
 
 ## Odevzdání
-Hotový funkční skript na zadané URL. Zkontroluji si jej přímo tam. 
+Hotový funkční skript na URL `https://tux.panska.cz/~10XPrijmeniJ/karty`. Zkontroluji si jej přímo tam. 
 
 
